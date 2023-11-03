@@ -1,2 +1,2 @@
 # RESCUES
-RESCUES: Resilience Enhancement in Supply Chains Under Environmental Shocks
+**RESCUES**: **R**esilience **E**nhancement in **S**upply **C**hains **U**nder **E**nvironmental **S**hocks
