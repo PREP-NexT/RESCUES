@@ -1,0 +1,190 @@
+Country,ISO,region,sub-region,continent
+Afghanistan,AFG,Asia,Southern Asia,Asia
+Albania,ALB,Europe,Southern Europe,Europe
+Algeria,DZA,Africa,Northern Africa,Africa
+Andorra,AND,Europe,Southern Europe,Europe
+Angola,AGO,Africa,Sub-Saharan Africa,Africa
+Antigua,ATG,Americas,Latin America and the Caribbean,North America
+Argentina,ARG,Americas,Latin America and the Caribbean,South America
+Armenia,ARM,Asia,Western Asia,Asia
+Aruba,ABW,Americas,Latin America and the Caribbean,South America
+Australia,AUS,Oceania,Australia and New Zealand,Oceania
+Austria,AUT,Europe,Western Europe,Europe
+Azerbaijan,AZE,Asia,Western Asia,Asia
+Bahamas,BHS,Americas,Latin America and the Caribbean,North America
+Bahrain,BHR,Asia,Western Asia,Asia
+Bangladesh,BGD,Asia,Southern Asia,Asia
+Barbados,BRB,Americas,Latin America and the Caribbean,
+Belarus,BLR,Europe,Eastern Europe,Europe
+Belgium,BEL,Europe,Western Europe,Europe
+Belize,BLZ,Americas,Latin America and the Caribbean,North America
+Benin,BEN,Africa,Sub-Saharan Africa,Africa
+Bermuda,BMU,Americas,Northern America,
+Bhutan,BTN,Asia,Southern Asia,Asia
+Bolivia,BOL,Americas,Latin America and the Caribbean,South America
+Bosnia and Herzegovina,BIH,Europe,Southern Europe,Europe
+Botswana,BWA,Africa,Sub-Saharan Africa,Africa
+Brazil,BRA,Americas,Latin America and the Caribbean,South America
+British Virgin Islands,VGB,Americas,Latin America and the Caribbean,
+Brunei,BRN,Asia,South-eastern Asia,Asia
+Bulgaria,BGR,Europe,Eastern Europe,Europe
+Burkina Faso,BFA,Africa,Sub-Saharan Africa,Africa
+Burundi,BDI,Africa,Sub-Saharan Africa,Africa
+Cambodia,KHM,Asia,South-eastern Asia,Asia
+Cameroon,CMR,Africa,Sub-Saharan Africa,Africa
+Canada,CAN,Americas,Northern America,North America
+Cape Verde,CPV,Africa,Sub-Saharan Africa,Africa
+Cayman Islands,CYM,Americas,Latin America and the Caribbean,
+Central African Republic,CAF,Africa,Sub-Saharan Africa,Africa
+Chad,TCD,Africa,Sub-Saharan Africa,Africa
+Chile,CHL,Americas,Latin America and the Caribbean,South America
+China,CHN,Asia,Eastern Asia,Asia
+Colombia,COL,Americas,Latin America and the Caribbean,South America
+Congo,COG,Africa,Sub-Saharan Africa,Africa
+Costa Rica,CRI,Americas,Latin America and the Caribbean,North America
+Croatia,HRV,Europe,Southern Europe,Europe
+Cuba,CUB,Americas,Latin America and the Caribbean,North America
+Cyprus,CYP,Asia,Western Asia,Asia
+Czech Republic,CZE,Europe,Eastern Europe,Europe
+Cote dIvoire,CIV,Africa,Sub-Saharan Africa,Africa
+North Korea,PRK,Asia,Eastern Asia,Asia
+DR Congo,COD,Africa,Sub-Saharan Africa,Africa
+Denmark,DNK,Europe,Northern Europe,Europe
+Djibouti,DJI,Africa,Sub-Saharan Africa,Africa
+Dominican Republic,DOM,Americas,Latin America and the Caribbean,North America
+Ecuador,ECU,Americas,Latin America and the Caribbean,South America
+Egypt,EGY,Africa,Northern Africa,Africa
+El Salvador,SLV,Americas,Latin America and the Caribbean,North America
+Eritrea,ERI,Africa,Sub-Saharan Africa,Africa
+Estonia,EST,Europe,Northern Europe,Europe
+Ethiopia,ETH,Africa,Sub-Saharan Africa,Africa
+Fiji,FJI,Oceania,Melanesia,Oceania
+Finland,FIN,Europe,Northern Europe,Europe
+France,FRA,Europe,Western Europe,Europe
+French Polynesia,PYF,Oceania,Polynesia,Oceania
+Gabon,GAB,Africa,Sub-Saharan Africa,Africa
+Gambia,GMB,Africa,Sub-Saharan Africa,Africa
+Georgia,GEO,Asia,Western Asia,Asia
+Germany,DEU,Europe,Western Europe,Europe
+Ghana,GHA,Africa,Sub-Saharan Africa,Africa
+Greece,GRC,Europe,Southern Europe,Europe
+Greenland,GRL,Americas,Northern America,North America
+Guatemala,GTM,Americas,Latin America and the Caribbean,North America
+Guinea,GIN,Africa,Sub-Saharan Africa,Africa
+Guyana,GUY,Americas,Latin America and the Caribbean,South America
+Haiti,HTI,Americas,Latin America and the Caribbean,North America
+Honduras,HND,Americas,Latin America and the Caribbean,North America
+Hong Kong,HKG,Asia,Eastern Asia,Asia
+Hungary,HUN,Europe,Eastern Europe,Europe
+Iceland,ISL,Europe,Northern Europe,Europe
+India,IND,Asia,Southern Asia,Asia
+Indonesia,IDN,Asia,South-eastern Asia,Asia
+Iran,IRN,Asia,Southern Asia,Asia
+Iraq,IRQ,Asia,Western Asia,Asia
+Ireland,IRL,Europe,Northern Europe,Europe
+Israel,ISR,Asia,Western Asia,Asia
+Italy,ITA,Europe,Southern Europe,Europe
+Jamaica,JAM,Americas,Latin America and the Caribbean,North America
+Japan,JPN,Asia,Eastern Asia,Asia
+Jordan,JOR,Asia,Western Asia,Asia
+Kazakhstan,KAZ,Asia,Central Asia,Asia
+Kenya,KEN,Africa,Sub-Saharan Africa,Africa
+Kuwait,KWT,Asia,Western Asia,Asia
+Kyrgyzstan,KGZ,Asia,Central Asia,Asia
+Laos,LAO,Asia,South-eastern Asia,Asia
+Latvia,LVA,Europe,Northern Europe,Europe
+Lebanon,LBN,Asia,Western Asia,Asia
+Lesotho,LSO,Africa,Sub-Saharan Africa,Africa
+Liberia,LBR,Africa,Sub-Saharan Africa,Africa
+Libya,LBY,Africa,Northern Africa,Africa
+Liechtenstein,LIE,Europe,Western Europe,Europe
+Lithuania,LTU,Europe,Northern Europe,Europe
+Luxembourg,LUX,Europe,Western Europe,Europe
+Macao SAR,MAC,Asia,Eastern Asia,Asia
+Madagascar,MDG,Africa,Sub-Saharan Africa,Africa
+Malawi,MWI,Africa,Sub-Saharan Africa,Africa
+Malaysia,MYS,Asia,South-eastern Asia,Asia
+Maldives,MDV,Asia,Southern Asia,Asia
+Mali,MLI,Africa,Sub-Saharan Africa,Africa
+Malta,MLT,Europe,Southern Europe,Europe
+Mauritania,MRT,Africa,Sub-Saharan Africa,Africa
+Mauritius,MUS,Africa,Sub-Saharan Africa,Africa
+Mexico,MEX,Americas,Latin America and the Caribbean,North America
+Monaco,MCO,Europe,Western Europe,Europe
+Mongolia,MNG,Asia,Eastern Asia,Asia
+Montenegro,MNE,Europe,Southern Europe,Europe
+Morocco,MAR,Africa,Northern Africa,Africa
+Mozambique,MOZ,Africa,Sub-Saharan Africa,Africa
+Myanmar,MMR,Asia,South-eastern Asia,Asia
+Namibia,NAM,Africa,Sub-Saharan Africa,Africa
+Nepal,NPL,Asia,Southern Asia,Asia
+Netherlands,NLD,Europe,Western Europe,Europe
+Netherlands Antilles,ANT,Americas,Latin America and the Caribbean,
+New Caledonia,NCL,Oceania,Melanesia,Oceania
+New Zealand,NZL,Oceania,Australia and New Zealand,Oceania
+Nicaragua,NIC,Americas,Latin America and the Caribbean,North America
+Niger,NER,Africa,Sub-Saharan Africa,Africa
+Nigeria,NGA,Africa,Sub-Saharan Africa,Africa
+Norway,NOR,Europe,Northern Europe,Europe
+Gaza Strip,PSE,Asia,Western Asia,Asia
+Oman,OMN,Asia,Western Asia,Asia
+Pakistan,PAK,Asia,Southern Asia,Asia
+Panama,PAN,Americas,Latin America and the Caribbean,North America
+Papua New Guinea,PNG,Oceania,Melanesia,Oceania
+Paraguay,PRY,Americas,Latin America and the Caribbean,South America
+Peru,PER,Americas,Latin America and the Caribbean,South America
+Philippines,PHL,Asia,South-eastern Asia,Asia
+Poland,POL,Europe,Eastern Europe,Europe
+Portugal,PRT,Europe,Southern Europe,Europe
+Qatar,QAT,Asia,Western Asia,Asia
+South Korea,KOR,Asia,Eastern Asia,Asia
+Moldova,MDA,Europe,Eastern Europe,Europe
+Romania,ROU,Europe,Eastern Europe,Europe
+Russia,RUS,Europe,Eastern Europe,Europe
+Rwanda,RWA,Africa,Sub-Saharan Africa,Africa
+Samoa,WSM,Oceania,Polynesia,Oceania
+San Marino,SMR,Europe,Southern Europe,Europe
+Sao Tome and Principe,STP,Africa,Sub-Saharan Africa,Africa
+Saudi Arabia,SAU,Asia,Western Asia,Asia
+Senegal,SEN,Africa,Sub-Saharan Africa,Africa
+Serbia,SRB,Europe,Southern Europe,Europe
+Seychelles,SYC,Africa,Sub-Saharan Africa,Africa
+Sierra Leone,SLE,Africa,Sub-Saharan Africa,Africa
+Singapore,SGP,Asia,South-eastern Asia,Asia
+Slovakia,SVK,Europe,Eastern Europe,Europe
+Slovenia,SVN,Europe,Southern Europe,Europe
+Somalia,SOM,Africa,Sub-Saharan Africa,Africa
+South Africa,ZAF,Africa,Sub-Saharan Africa,Africa
+South Sudan,SDS,Africa,Sub-Saharan Africa,
+Spain,ESP,Europe,Southern Europe,Europe
+Sri Lanka,LKA,Asia,Southern Asia,Asia
+Sudan,SUD,Africa,Sub-Saharan Africa,
+Suriname,SUR,Americas,Latin America and the Caribbean,South America
+Swaziland,SWZ,Africa,Sub-Saharan Africa,Africa
+Sweden,SWE,Europe,Northern Europe,Europe
+Switzerland,CHE,Europe,Western Europe,Europe
+Syria,SYR,Asia,Western Asia,Asia
+Taiwan,TWN,Asia,Eastern Asia,Asia
+Tajikistan,TJK,Asia,Central Asia,Asia
+Thailand,THA,Asia,South-eastern Asia,Asia
+TFYR Macedonia,MKD,Europe,Southern Europe,Europe
+Togo,TGO,Africa,Sub-Saharan Africa,Africa
+Trinidad and Tobago,TTO,Americas,Latin America and the Caribbean,North America
+Tunisia,TUN,Africa,Northern Africa,Africa
+Turkey,TUR,Asia,Western Asia,Asia
+Turkmenistan,TKM,Asia,Central Asia,Asia
+Former USSR,USR,,,
+Uganda,UGA,Africa,Sub-Saharan Africa,Africa
+Ukraine,UKR,Europe,Eastern Europe,Europe
+UAE,ARE,Asia,Western Asia,Asia
+UK,GBR,Europe,Northern Europe,Europe
+Tanzania,TZA,Africa,Sub-Saharan Africa,Africa
+USA,USA,Americas,Northern America,North America
+Uruguay,URY,Americas,Latin America and the Caribbean,South America
+Uzbekistan,UZB,Asia,Central Asia,Asia
+Vanuatu,VUT,Oceania,Melanesia,Oceania
+Venezuela,VEN,Americas,Latin America and the Caribbean,South America
+Viet Nam,VNM,Asia,South-eastern Asia,Asia
+Yemen,YEM,Asia,Western Asia,Asia
+Zambia,ZMB,Africa,Sub-Saharan Africa,Africa
+Zimbabwe,ZWE,Africa,Sub-Saharan Africa,Africa
