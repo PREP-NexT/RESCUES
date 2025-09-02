@@ -1,7 +1,9 @@
-# RESCUES
-**RESCUES**: **R**esilience **E**nhancement in **S**upply **C**hains **U**nder **E**nvironmental **S**hocks
+<p align="center">
+  <img src="RESCUES Horizontal Lockup@3x.png" alt="fig1" width="450px">
+</p>
 
-RESCUES is a supply chain network-based framework to evaluate both the direct and ripple indirect economic risks posed by individual and compound hydroclimate shocks under future climate change based on the Shared Socioeconomic Pathways (SSP) scenarios.
+## Overview
+**RESCUES** (**R**esilience **E**nhancement in **S**upply **C**hains **U**nder **E**nvironmental **S**hocks) is a supply chain network-based framework to evaluate both the direct and ripple indirect economic risks posed by individual and compound hydroclimate shocks under future climate change based on the Shared Socioeconomic Pathways (SSP) scenarios.
 
 ## Usage
 The scripts should be executed in the following order:
