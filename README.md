@@ -3,105 +3,74 @@
 </p>
 
 ## Overview
-**RESCUES** (**R**esilience **E**nhancement in **S**upply **C**hains **U**nder **E**nvironmental **S**hocks) is a supply chain network-based framework to evaluate both the direct and ripple indirect economic risks posed by individual and compound hydroclimate shocks under future climate change based on the Shared Socioeconomic Pathways (SSP) scenarios.
+**RESCUES** (**R**esilience **E**nhancement in **S**upply **C**hains **U**nder **E**nvironmental **S**hocks) is a dynamic economic network framework for assessing the direct and cascading economic impacts of individual and compound hydroclimatic shocks in agriculture.
+
+This repository accompanies the manuscript *Global supply chains transmit and buffer hydroclimate shocks in agriculture*. The model builds on the 2016 Eora26 multi-regional input–output (MRIO) database, covering 189 countries and 26 sectors, and incorporates endogenous price adjustment, supplier reallocation, inventory buffering, overproduction, and production technology adjustment. The study considers 12 CMIP6 climate models, two Shared Socioeconomic Pathways (SSP1-2.6 and SSP5-8.5), and nine hydroclimatic shock categories (pluvial, drought, and compound events at extreme, severe, and moderate levels).
+
+## Repository structure
+
+| File or directory | Description |
+|---|---|
+| `simuPrice.py` | Main RESCUES simulation with endogenous price adjustment. |
+| `simuPrice_ExpRes.py` | Simulates hydroclimatic shocks combined with agricultural export restrictions. |
+| `UA_simuPrice.py` | Runs parameter uncertainty and sensitivity experiments. |
+| `simuPrice_validation.py` | Historical case assessment based on the 2021 Henan floods in China. |
+| `FUNC.py`, `process_data.py` | Model functions and MRIO data processing utilities. |
+| `Eora26Structure.xlsx` | Eora26 database structure and classification. |
+| `secondary_data/ag_lossExtreme/` | Processed country-level agricultural loss estimates used as external production shocks. |
+| `World_Development_Indicators/` | Auxiliary country-level socioeconomic and geographic data. |
+| `LHS_sampling_price/` | Latin hypercube sampling (LHS) script, parameter template, and experimental design. |
+| `validation/results_with_price/` | Historical case assessment results and value-added accounting checks. |
+| `Plot_with_price/` | Plotting notebooks, scripts, auxiliary data, and figure output directories. |
+
+
+## Requirements
+
+- Python 3.11 (simulation and post-processing), with NumPy, pandas, SciPy, and Jupyter Notebook.
+- Additional visualization packages: Matplotlib, seaborn, GeoPandas, Cartopy, Pillow, generativepy, and joypy.
+- R with `lhs` for Latin hypercube sampling. Circular trade-flow plots also require tidyverse, viridis, patchwork, hrbrthemes, circlize, chorddiag, and reticulate.
+
+## Data availability
+
+The repository contains the model and visualization code, processed agricultural shock data, and selected auxiliary data and results. Large input datasets and complete simulation outputs will be made available separately through an external data repository. The download link will be added here once available.
+
+Full reproduction requires the 2016 Eora26 basic-price MRIO tables and labels, country-level climate/SPI data used in event-based analyses, and the relevant simulation outputs, including bilateral order arrays and uncertainty experiment results. The 2016 Eora26 basic-price MRIO tables and associated labels, country-level climate and Standardized Precipitation Index (SPI) data, and key simulation outputs supporting the findings of this study are available on [Zenodo](INSERT_ZENODO_DOI_LINK).
+
 
 ## Usage
-The scripts should be executed in the following order:
 
-#### 1. `Extract_region_level.py`
-This script processes high-resolution precipitation data from CMIP6 climate models and aggregates it to the national level. It calculates area-weighted monthly precipitation for each country based on a country mask file and grid cell areas. The script supports multiple models and SSP scenarios (e.g., SSP1-2.6, SSP5-8.5), and outputs a CSV file of precipitation time series by country.
+Run the simulation scripts from the repository root. Before execution, update local input and output paths, create the required result directories, and check the selected SSP, climate model, and shock category. The scripts are configured for individual batches rather than all study scenarios in a single run.
 
-Key features and steps:
-- Computes the surface area of each grid cell.
-- Calculates area weights for each country based on its spatial extent.
-- Aggregates gridded precipitation data to country level using the area weights.
-- Supports batch processing of multiple climate models and scenarios.
-- Outputs monthly precipitation (mm/month) for each country from 2015–2100.
+1. **Prepare input data.** Place the 2016 Eora26 tables and labels in `Eora26_2016_bp/`, as expected by `process_data.py`. The processed agricultural shocks are provided in `secondary_data/ag_lossExtreme/`; the original gridded climate-data preprocessing is not included in this archive.
 
-#### 2. `ag_losses_extreme_spi.py`
-This script estimates agricultural productivity losses caused by hydroclimatic extremes—specifically, compound droughts and pluvials—using area-weighted standardized precipitation indices (SPI) derived from CMIP6 precipitation projections. It combines climate model outputs with empirical coefficients from regression results (Kotz, 2022) to quantify the marginal economic effects of extreme weather on agriculture at the country level.
+2. **Run the main simulation.** Execute `python simuPrice.py`. The model propagates agricultural production shocks through the global supply chain network over the study period (2016–2050), accounting for adaptive responses and price dynamics. Results are written to `Results_with_price/TechProExtreme/`, including annual output (`*_IOX.csv`), value-added coefficients (`*_E_VA.csv`), and direct damage (`*_DirectDamage.csv`). Order arrays are also used for trade-flow analysis; check the baseline order inputs and enable the relevant exports if needed.
 
-Key features and steps:
-- Converts gridded monthly precipitation data into country-level SPI using WASP (Weighted Anomaly Standardized Precipitation).
-- Categorizes SPI values into nine types of extremes (extreme/severe/moderate wet, dry, and compound).
-- Applies estimated marginal effects to compute agricultural loss for each country and year (2015–2054).
-- Outputs annual country-level agricultural losses for each climate model and SSP scenario.
-- Aggregates multi-model means for each scenario and saves results as CSV files.
+3. **Run export restriction scenarios.** Execute `python simuPrice_ExpRes.py` to assess temporary 50% agricultural export restrictions imposed by the USA, China, India, and Indonesia, individually or jointly. Configure the SSP, shock severity, and two- or five-year restriction period beginning in 2025. Outputs are written to `Results_with_price/TechProExpResExtreme/`.
 
-Output:
-- Country-year SPI and WASP tables.
-- Agricultural loss estimates by shock type (e.g., w_losses_pExtreme, w_losses_comSevere, etc.) under each SSP.
-- Multi-model mean loss estimates for comparison.
+4. **Run uncertainty and sensitivity analysis.** Use `LHS_sampling_price/LHS_sampling.R` to generate the experimental design if needed, or use the supplied `exp_design_LHS.csv` after checking it against the parameter ranges in Supplementary Table S8. Execute `python UA_simuPrice.py` to run the baseline and 100 LHS parameter combinations varying 12 model parameters. Results are written to `Results_with_price/UA_TechPro/`.
 
-#### 3. `simuTechProExtreme.py` 
-This script simulates the cascading economic impacts of agricultural productivity shocks—caused by hydroclimatic extremes—on global production.
+5. **Run the historical case assessment.** Execute `python simuPrice_validation.py` to simulate economic impacts associated with the 2021 Henan floods. Selected outputs are provided in `validation/results_with_price/`.
 
-Key features and steps:
-- Integrates scenario-specific agricultural shocks (from climate models and SPI-based loss estimates) into a global multi-regional input–output (MRIO) model.
-- Simulates annual shock propagation over a 35-year horizon across 189 countries and 26 sectors.
-- Incorporates adaptive behaviors, such as: technological adjustment in production coefficients, stock-based buffering and overproduction, inventory-driven reordering, demand redistribution through evolving final and intermediate input shares.
-- Iteratively computes constrained production (IOX_t), value-added (IOV_t), order matrix (OrderMat), and inventories at each time step.
+6. **Reproduce figures.** Open the notebooks in `Plot_with_price/plot/` and execute the cells in order, or run the corresponding Python or R scripts. Adjust local data, figure, and font paths as necessary. Prepare aggregated order arrays with the `save_order_*.ipynb` notebooks for analyses that require bilateral trade flows. Some order-array exports in the simulation scripts are disabled by default.
 
-Input requirements:
-- Processed agricultural loss data (e.g., w_losses_pExtreme_ACCESS-CM2_ssp585_ag.csv)
-- Baseline IO data from Eora26 (intermediate, final, and value-added matrices)
-- Auxiliary functions from FUNC.py and data loading utilities in process_data.py
+## Figure reproduction
 
-Output files include:
-- *_IOX.csv: simulated annual total outputs under shocks.
-- *_DirectDamage.csv: direct damage estimates by sector and region.
-- *_order.npy: dynamic bilateral inter- and intra-country order matrices for agriculture and all sectors.
+The following scripts generate the results and component panels used in the main and supplementary figures.
 
-#### 4. `simuTechProExpResExtreme.py` 
-This script simulates the compounded global economic impacts of agricultural productivity shocks (due to extreme precipitation events) in conjunction with export restrictions on agricultural products. It extends the dynamic economic network framework by incorporating temporary, country-specific export barriers.
+| Figure(s) | Plotting file(s) in `Plot_with_price/plot/` |
+|---|---|
+| Fig. 2; Fig. S1 | `Plot_IOV_Extreme.ipynb` |
+| Fig. S2 | `plot_sector_combo.py` |
+| Fig. 3; Fig. S3 | `Plot_per_event.ipynb`, `Plot_per_event_region.ipynb` |
+| Fig. 4; Figs. S4–S8 | `Plot_dir_vs_ind_*.ipynb`, `Plot_ineq_gini.ipynb`, `Plot_ineq_ua_dir_vs_ind_*.ipynb` |
+| Fig. 5; Figs. S9–S11 | `Plot_ExpRes_Extreme_tot.ipynb` (select shock severity) |
+| Fig. 6a–f; Figs. S12–S15a–f | `Plot_ExpRes_all_sectors_*_5_country.ipynb` |
+| Fig. 6g–i; Figs. S12–S15g–i | `Plot_ag_trade_loss_ExpRes_dev.R` |
+| Figs. S16–S17 | `Plot_ExpRes_Combined_5_sectoral.ipynb` |
+| Figs. S18–S22 | `Plot_ExpRes_ag_trade.ipynb` |
+| Fig. S23 | `Plot_UA_price.ipynb` |
 
-Key features and steps:
-- Implements export restrictions (e.g., 50% reduction in agricultural exports) for selected countries (e.g., China, USA, India, Indonesia) during specified time windows (two years or five years).
-- Integrates country-level precipitation-driven agricultural loss estimates (from SPI-based model outputs).
-- Runs multi-year (2016–2050) simulations for all combinations of:
-- - 12 climate models
-- - 2 SSP scenarios (SSP1-2.6, SSP5-8.5)
-- - 9 extreme weather categories (pluvial/drought/compound, in three severities)
-- - 5 * 2 export restriction scenarios 
-- - Captures production adjustments, trade reallocations, and inter-sectoral feedbacks under joint weather-trade shocks.
-
-Output files include:
-- *_IOX.csv: Simulated annual total outputs under shocks.
-- *_order.npy: Dynamic bilateral inter- and intra-country order matrices for agriculture and all sectors.
-
-#### 5. `UA_simuTechProExtreme.py` 
-This script performs uncertainty analysis of global economic output under climate-induced agricultural shocks. It quantifies the impacts of extreme precipitation events on production systems and assesses the resilience of global supply chains by varying key adaptive parameters.
-
-Key features and steps:
-- Implements a sensitivity analysis based on six uncertain parameters:
-	1.	Production technology adjustment: maximum technical progress rate ($\alpha_{js}^{\max}$), adjustment time scale ($\tau_\alpha^\downarrow$)
-	2.	Demand adaptation: demand elasticity ($\eta_{ir}$), adaptation time scale ($\tau_o$)
-	3.	Overproduction capacity: maximum overproduction rate ($\beta_{ir}^{\max}$)
-	4.	Inventory utilization: inventory duration ($n_{i\rightarrow js}$)
-- Samples parameter combinations using Latin Hypercube Sampling (LHS) to generate multiple simulation trajectories.
-- Simulates 35-year dynamic adjustment processes under multiple hydroclimatic extreme scenarios (e.g., pExtreme, nExtreme, comSevere)
-
-Output files include:
-- "./Results/UA_TechPro/IOXExtreme/{scenario}_{simu}.csv": Simulated annual total outputs under each uncertainty scenario.
-
-#### 6. Codes for visualization
-- `Plot_IOV_Extreme.ipynb`: generates Fig. 2 and Fig. S1.
-- `Plot_per_event.ipynb`, `Plot_per_event_region.ipynb`: Generates Fig. 3 and Fig. S2.
-- `Plot_dir_vs_ind_extreme.ipynb`, `Plot_dir_vs_ind_severe.ipynb`, `Plot_dir_vs_ind_moderate.ipynb`, `Plot_ineq_gini.ipynb`: generate Fig. 4a,c,e; Figs. S3-S7a,c,e.
-- `Plot_ineq_ua_dir_vs_ind_extreme.ipynb`, `Plot_ineq_ua_dir_vs_ind_severe.ipynb`, `Plot_ineq_ua_dir_vs_ind_moderate.ipynb`: generate Fig. 4b,d,f; Figs. S3-S7b,d,f.
-- `Sec_heatmap.R`: generates Fig. S8.
-- `Plot_ExpRes_Extreme_tot.ipynb`, `Plot_ExpRes_Severe_tot.ipynb`, `Plot_ExpRes_Moderate_tot.ipynb`: generate Fig. 5a,b,c; Figs. S9-S13a,b,c.
-- `Plot_ExpRes_Extreme_income.ipynb`, `Plot_ExpRes_Severe_income.ipynb`, `Plot_ExpRes_Moderate_income.ipynb`: generate Fig. 5d,e,f; Figs. S9-S13d,e,f.
-- `Plot_ExpRes_Combined_5_sectoral.ipynb`: generates Figs. S14 and S15.
-- `Plot_ag_trade_Combined_5.ipynb`: generates Figs. S16, S18, S20, S22, and S24.
-- `Plot_ExpRes_AG_Combined_5.ipynb`: generates Fig. 6a-f.
-- `Plot_ExpRes_AG_USA_5.ipynb`: generates Fig. S17a-f.
-- `Plot_ExpRes_AG_CHN_5.ipynb`: generates Fig. S19a-f.
-- `Plot_ExpRes_AG_IDN_5.ipynb`: generates Fig. S21a-f.
-- `Plot_ExpRes_AG_IND_5.ipynb`: generates Fig. S23a-f.
-- `Plot_ag_trade_ExpRes_dev.R`: generates Fig. 6g,h,i; Figs. S17, S19, S21, S23g,h,i.
-- `Plot_UA.ipynb`: generates Fig. S25.
-
+The figure directories under `Plot_with_price/` contain or receive outputs for the corresponding shock severities and export restriction scenarios. Geospatial plots require compatible Natural Earth boundary data.
 
 
 
