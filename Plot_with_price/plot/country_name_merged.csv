@@ -1,0 +1,190 @@
+ISO,Country,region,subregion,continent,Country_Code,perIncome_percentiles
+AFG,Afghanistan,Asia,Southern Asia,Asia,AFG,Low
+ALB,Albania,Europe,Southern Europe,Europe,ALB,Medium
+DZA,Algeria,Africa,Northern Africa,Africa,DZA,Lower middle
+AND,Andorra,Europe,Southern Europe,Europe,AND,High
+AGO,Angola,Africa,Sub-Saharan Africa,Africa,AGO,Low
+ATG,Antigua,Americas,Latin America and the Caribbean,North America,ATG,Medium
+ARG,Argentina,Americas,Latin America and the Caribbean,South America,ARG,Upper middle
+ARM,Armenia,Asia,Western Asia,Asia,ARM,Medium
+ABW,Aruba,Americas,Latin America and the Caribbean,South America,ABW,High
+AUS,Australia,Oceania,Australia and New Zealand,Oceania,AUS,High
+AUT,Austria,Europe,Western Europe,Europe,AUT,High
+AZE,Azerbaijan,Asia,Western Asia,Asia,AZE,Medium
+BHS,Bahamas,Americas,Latin America and the Caribbean,North America,BHS,High
+BHR,Bahrain,Asia,Western Asia,Asia,BHR,Upper middle
+BGD,Bangladesh,Asia,Southern Asia,Asia,BGD,Lower middle
+BRB,Barbados,Americas,Latin America and the Caribbean,,BRB,Upper middle
+BLR,Belarus,Europe,Eastern Europe,Europe,BLR,Medium
+BEL,Belgium,Europe,Western Europe,Europe,BEL,High
+BLZ,Belize,Americas,Latin America and the Caribbean,North America,BLZ,Medium
+BEN,Benin,Africa,Sub-Saharan Africa,Africa,BEN,Low
+BMU,Bermuda,Americas,Northern America,,BMU,High
+BTN,Bhutan,Asia,Southern Asia,Asia,BTN,Lower middle
+BOL,Bolivia,Americas,Latin America and the Caribbean,South America,BOL,Lower middle
+BIH,Bosnia and Herzegovina,Europe,Southern Europe,Europe,BIH,Medium
+BWA,Botswana,Africa,Sub-Saharan Africa,Africa,BWA,Medium
+BRA,Brazil,Americas,Latin America and the Caribbean,South America,BRA,Medium
+VGB,British Virgin Islands,Americas,Latin America and the Caribbean,,VGB,Medium
+BRN,Brunei,Asia,South-eastern Asia,Asia,BRN,High
+BGR,Bulgaria,Europe,Eastern Europe,Europe,BGR,Upper middle
+BFA,Burkina Faso,Africa,Sub-Saharan Africa,Africa,BFA,Low
+BDI,Burundi,Africa,Sub-Saharan Africa,Africa,BDI,Low
+KHM,Cambodia,Asia,South-eastern Asia,Asia,KHM,Low
+CMR,Cameroon,Africa,Sub-Saharan Africa,Africa,CMR,Low
+CAN,Canada,Americas,Northern America,North America,CAN,High
+CPV,Cape Verde,Africa,Sub-Saharan Africa,Africa,CPV,Lower middle
+CYM,Cayman Islands,Americas,Latin America and the Caribbean,,CYM,Medium
+CAF,Central African Republic,Africa,Sub-Saharan Africa,Africa,CAF,Low
+TCD,Chad,Africa,Sub-Saharan Africa,Africa,TCD,Low
+CHL,Chile,Americas,Latin America and the Caribbean,South America,CHL,Upper middle
+CHN,China,Asia,Eastern Asia,Asia,CHN,Upper middle
+COL,Colombia,Americas,Latin America and the Caribbean,South America,COL,Medium
+COG,Congo,Africa,Sub-Saharan Africa,Africa,COG,Low
+CRI,Costa Rica,Americas,Latin America and the Caribbean,North America,CRI,Upper middle
+HRV,Croatia,Europe,Southern Europe,Europe,HRV,Upper middle
+CUB,Cuba,Americas,Latin America and the Caribbean,North America,CUB,Upper middle
+CYP,Cyprus,Asia,Western Asia,Asia,CYP,High
+CZE,Czech Republic,Europe,Eastern Europe,Europe,CZE,High
+CIV,Cote dIvoire,Africa,Sub-Saharan Africa,Africa,CIV,Lower middle
+PRK,North Korea,Asia,Eastern Asia,Asia,PRK,Medium
+COD,DR Congo,Africa,Sub-Saharan Africa,Africa,COD,Low
+DNK,Denmark,Europe,Northern Europe,Europe,DNK,High
+DJI,Djibouti,Africa,Sub-Saharan Africa,Africa,DJI,Lower middle
+DOM,Dominican Republic,Americas,Latin America and the Caribbean,North America,DOM,Upper middle
+ECU,Ecuador,Americas,Latin America and the Caribbean,South America,ECU,Medium
+EGY,Egypt,Africa,Northern Africa,Africa,EGY,Lower middle
+SLV,El Salvador,Americas,Latin America and the Caribbean,North America,SLV,Lower middle
+ERI,Eritrea,Africa,Sub-Saharan Africa,Africa,ERI,Low
+EST,Estonia,Europe,Northern Europe,Europe,EST,High
+ETH,Ethiopia,Africa,Sub-Saharan Africa,Africa,ETH,Low
+FJI,Fiji,Oceania,Melanesia,Oceania,FJI,Lower middle
+FIN,Finland,Europe,Northern Europe,Europe,FIN,High
+FRA,France,Europe,Western Europe,Europe,FRA,High
+PYF,French Polynesia,Oceania,Polynesia,Oceania,PYF,High
+GAB,Gabon,Africa,Sub-Saharan Africa,Africa,GAB,Medium
+GMB,Gambia,Africa,Sub-Saharan Africa,Africa,GMB,Low
+GEO,Georgia,Asia,Western Asia,Asia,GEO,Medium
+DEU,Germany,Europe,Western Europe,Europe,DEU,High
+GHA,Ghana,Africa,Sub-Saharan Africa,Africa,GHA,Lower middle
+GRC,Greece,Europe,Southern Europe,Europe,GRC,Upper middle
+GRL,Greenland,Americas,Northern America,North America,GRL,High
+GTM,Guatemala,Americas,Latin America and the Caribbean,North America,GTM,Medium
+GIN,Guinea,Africa,Sub-Saharan Africa,Africa,GIN,Low
+GUY,Guyana,Americas,Latin America and the Caribbean,South America,GUY,Medium
+HTI,Haiti,Americas,Latin America and the Caribbean,North America,HTI,Lower middle
+HND,Honduras,Americas,Latin America and the Caribbean,North America,HND,Lower middle
+HKG,Hong Kong,Asia,Eastern Asia,Asia,HKG,Upper middle
+HUN,Hungary,Europe,Eastern Europe,Europe,HUN,Upper middle
+ISL,Iceland,Europe,Northern Europe,Europe,ISL,High
+IND,India,Asia,Southern Asia,Asia,IND,Lower middle
+IDN,Indonesia,Asia,South-eastern Asia,Asia,IDN,Lower middle
+IRN,Iran,Asia,Southern Asia,Asia,IRN,Lower middle
+IRQ,Iraq,Asia,Western Asia,Asia,IRQ,Lower middle
+IRL,Ireland,Europe,Northern Europe,Europe,IRL,High
+ISR,Israel,Asia,Western Asia,Asia,ISR,High
+ITA,Italy,Europe,Southern Europe,Europe,ITA,High
+JAM,Jamaica,Americas,Latin America and the Caribbean,North America,JAM,Medium
+JPN,Japan,Asia,Eastern Asia,Asia,JPN,High
+JOR,Jordan,Asia,Western Asia,Asia,JOR,Lower middle
+KAZ,Kazakhstan,Asia,Central Asia,Asia,KAZ,Medium
+KEN,Kenya,Africa,Sub-Saharan Africa,Africa,KEN,Lower middle
+KWT,Kuwait,Asia,Western Asia,Asia,KWT,High
+KGZ,Kyrgyzstan,Asia,Central Asia,Asia,KGZ,Low
+LAO,Laos,Asia,South-eastern Asia,Asia,LAO,Lower middle
+LVA,Latvia,Europe,Northern Europe,Europe,LVA,Upper middle
+LBN,Lebanon,Asia,Western Asia,Asia,LBN,Lower middle
+LSO,Lesotho,Africa,Sub-Saharan Africa,Africa,LSO,Low
+LBR,Liberia,Africa,Sub-Saharan Africa,Africa,LBR,Low
+LBY,Libya,Africa,Northern Africa,Africa,LBY,Medium
+LIE,Liechtenstein,Europe,Western Europe,Europe,LIE,High
+LTU,Lithuania,Europe,Northern Europe,Europe,LTU,High
+LUX,Luxembourg,Europe,Western Europe,Europe,LUX,High
+MAC,Macao SAR,Asia,Eastern Asia,Asia,MAC,Upper middle
+MDG,Madagascar,Africa,Sub-Saharan Africa,Africa,MDG,Low
+MWI,Malawi,Africa,Sub-Saharan Africa,Africa,MWI,Low
+MYS,Malaysia,Asia,South-eastern Asia,Asia,MYS,Upper middle
+MDV,Maldives,Asia,Southern Asia,Asia,MDV,Upper middle
+MLI,Mali,Africa,Sub-Saharan Africa,Africa,MLI,Low
+MLT,Malta,Europe,Southern Europe,Europe,MLT,Medium
+MRT,Mauritania,Africa,Sub-Saharan Africa,Africa,MRT,Lower middle
+MUS,Mauritius,Africa,Sub-Saharan Africa,Africa,MUS,Upper middle
+MEX,Mexico,Americas,Latin America and the Caribbean,North America,MEX,Upper middle
+MCO,Monaco,Europe,Western Europe,Europe,MCO,High
+MNG,Mongolia,Asia,Eastern Asia,Asia,MNG,Lower middle
+MNE,Montenegro,Europe,Southern Europe,Europe,MNE,Upper middle
+MAR,Morocco,Africa,Northern Africa,Africa,MAR,Lower middle
+MOZ,Mozambique,Africa,Sub-Saharan Africa,Africa,MOZ,Low
+MMR,Myanmar,Asia,South-eastern Asia,Asia,MMR,Low
+NAM,Namibia,Africa,Sub-Saharan Africa,Africa,NAM,Medium
+NPL,Nepal,Asia,Southern Asia,Asia,NPL,Low
+NLD,Netherlands,Europe,Western Europe,Europe,NLD,High
+ANT,Netherlands Antilles,Americas,Latin America and the Caribbean,,ANT,
+NCL,New Caledonia,Oceania,Melanesia,Oceania,NCL,Upper middle
+NZL,New Zealand,Oceania,Australia and New Zealand,Oceania,NZL,High
+NIC,Nicaragua,Americas,Latin America and the Caribbean,North America,NIC,Lower middle
+NER,Niger,Africa,Sub-Saharan Africa,Africa,NER,Low
+NGA,Nigeria,Africa,Sub-Saharan Africa,Africa,NGA,Lower middle
+NOR,Norway,Europe,Northern Europe,Europe,NOR,High
+PSE,Gaza Strip,Asia,Western Asia,Asia,PSE,Lower middle
+OMN,Oman,Asia,Western Asia,Asia,OMN,Upper middle
+PAK,Pakistan,Asia,Southern Asia,Asia,PAK,Low
+PAN,Panama,Americas,Latin America and the Caribbean,North America,PAN,Upper middle
+PNG,Papua New Guinea,Oceania,Melanesia,Oceania,PNG,Lower middle
+PRY,Paraguay,Americas,Latin America and the Caribbean,South America,PRY,Medium
+PER,Peru,Americas,Latin America and the Caribbean,South America,PER,Medium
+PHL,Philippines,Asia,South-eastern Asia,Asia,PHL,Lower middle
+POL,Poland,Europe,Eastern Europe,Europe,POL,Upper middle
+PRT,Portugal,Europe,Southern Europe,Europe,PRT,Upper middle
+QAT,Qatar,Asia,Western Asia,Asia,QAT,High
+KOR,South Korea,Asia,Eastern Asia,Asia,KOR,High
+MDA,Moldova,Europe,Eastern Europe,Europe,MDA,Medium
+ROU,Romania,Europe,Eastern Europe,Europe,ROU,Upper middle
+RUS,Russia,Europe,Eastern Europe,Europe,RUS,Upper middle
+RWA,Rwanda,Africa,Sub-Saharan Africa,Africa,RWA,Low
+WSM,Samoa,Oceania,Polynesia,Oceania,WSM,Lower middle
+SMR,San Marino,Europe,Southern Europe,Europe,SMR,High
+STP,Sao Tome and Principe,Africa,Sub-Saharan Africa,Africa,STP,Lower middle
+SAU,Saudi Arabia,Asia,Western Asia,Asia,SAU,Upper middle
+SEN,Senegal,Africa,Sub-Saharan Africa,Africa,SEN,Low
+SRB,Serbia,Europe,Southern Europe,Europe,SRB,Upper middle
+SYC,Seychelles,Africa,Sub-Saharan Africa,Africa,SYC,Upper middle
+SLE,Sierra Leone,Africa,Sub-Saharan Africa,Africa,SLE,Low
+SGP,Singapore,Asia,South-eastern Asia,Asia,SGP,High
+SVK,Slovakia,Europe,Eastern Europe,Europe,SVK,Upper middle
+SVN,Slovenia,Europe,Southern Europe,Europe,SVN,High
+SOM,Somalia,Africa,Sub-Saharan Africa,Africa,SOM,Low
+ZAF,South Africa,Africa,Sub-Saharan Africa,Africa,ZAF,Medium
+SDS,South Sudan,Africa,Sub-Saharan Africa,,SSD,Low
+ESP,Spain,Europe,Southern Europe,Europe,ESP,High
+LKA,Sri Lanka,Asia,Southern Asia,Asia,LKA,Lower middle
+SUD,Sudan,Africa,Sub-Saharan Africa,,SUD,Low
+SUR,Suriname,Americas,Latin America and the Caribbean,South America,SUR,Lower middle
+SWZ,Swaziland,Africa,Sub-Saharan Africa,Africa,SWZ,Lower middle
+SWE,Sweden,Europe,Northern Europe,Europe,SWE,High
+CHE,Switzerland,Europe,Western Europe,Europe,CHE,High
+SYR,Syria,Asia,Western Asia,Asia,SYR,Low
+TWN,Taiwan,Asia,Eastern Asia,Asia,TWN,
+TJK,Tajikistan,Asia,Central Asia,Asia,TJK,Low
+THA,Thailand,Asia,South-eastern Asia,Asia,THA,Medium
+MKD,TFYR Macedonia,Europe,Southern Europe,Europe,MKD,Medium
+TGO,Togo,Africa,Sub-Saharan Africa,Africa,TGO,Low
+TTO,Trinidad and Tobago,Americas,Latin America and the Caribbean,North America,TTO,Upper middle
+TUN,Tunisia,Africa,Northern Africa,Africa,TUN,Lower middle
+TUR,Turkey,Asia,Western Asia,Asia,TUR,Upper middle
+TKM,Turkmenistan,Asia,Central Asia,Asia,TKM,Medium
+USR,Former USSR,Former USSR,,Former USSR,USR,
+UGA,Uganda,Africa,Sub-Saharan Africa,Africa,UGA,Low
+UKR,Ukraine,Europe,Eastern Europe,Europe,UKR,Medium
+ARE,UAE,Asia,Western Asia,Asia,ARE,High
+GBR,UK,Europe,Northern Europe,Europe,GBR,High
+TZA,Tanzania,Africa,Sub-Saharan Africa,Africa,TZA,Low
+USA,USA,Americas,Northern America,North America,USA,High
+URY,Uruguay,Americas,Latin America and the Caribbean,South America,URY,Upper middle
+UZB,Uzbekistan,Asia,Central Asia,Asia,UZB,Low
+VUT,Vanuatu,Oceania,Melanesia,Oceania,VUT,Lower middle
+VEN,Venezuela,Americas,Latin America and the Caribbean,South America,VEN,Upper middle
+VNM,Viet Nam,Asia,South-eastern Asia,Asia,VNM,Lower middle
+YEM,Yemen,Asia,Western Asia,Asia,YEM,Low
+ZMB,Zambia,Africa,Sub-Saharan Africa,Africa,ZMB,Low
+ZWE,Zimbabwe,Africa,Sub-Saharan Africa,Africa,ZWE,Lower middle

@@ -1,0 +1,235 @@
+Sector,Scenario,SSP126,SSP585
+Agriculture,Pluvial Extreme,0.308084,0.351230
+Fishing,Pluvial Extreme,0.259341,0.300327
+Mining and Quarrying,Pluvial Extreme,0.000025,0.000027
+Food & Beverages,Pluvial Extreme,0.020157,0.022735
+Textiles and Wearing Apparel,Pluvial Extreme,0.013811,0.019833
+Wood and Paper,Pluvial Extreme,0.001859,0.002097
+"Petroleum, Chemical and Non-Metallic Mineral Products",Pluvial Extreme,0.000620,0.000771
+Metal Products,Pluvial Extreme,0.000080,0.000098
+Electrical and Machinery,Pluvial Extreme,0.000606,0.000903
+Transport Equipment,Pluvial Extreme,0.000354,0.000435
+Other Manufacturing,Pluvial Extreme,0.005769,0.009510
+Recycling,Pluvial Extreme,0.003790,0.004007
+"Electricity, Gas and Water",Pluvial Extreme,0.000036,0.000028
+Construction,Pluvial Extreme,0.000297,0.000526
+Maintenance and Repair,Pluvial Extreme,0.000072,0.000090
+Wholesale Trade,Pluvial Extreme,0.000120,0.000147
+Retail Trade,Pluvial Extreme,0.000167,0.000225
+Hotels and Restraurants,Pluvial Extreme,0.004239,0.005282
+Transport,Pluvial Extreme,0.000322,0.000401
+Post and Telecommunications,Pluvial Extreme,0.000038,0.000038
+Finacial Intermediation and Business Activities,Pluvial Extreme,0.000087,0.000098
+Public Administration,Pluvial Extreme,0.000033,0.000039
+"Education, Health and Other Services",Pluvial Extreme,0.000135,0.000183
+Private Households,Pluvial Extreme,0.000174,0.000275
+Others,Pluvial Extreme,0.000040,0.000061
+Re-export & Re-import,Pluvial Extreme,0.000447,0.000508
+Agriculture,Drought Extreme,0.360844,0.324063
+Fishing,Drought Extreme,0.330760,0.306919
+Mining and Quarrying,Drought Extreme,0.000060,0.000067
+Food & Beverages,Drought Extreme,0.030506,0.026204
+Textiles and Wearing Apparel,Drought Extreme,0.015114,0.009334
+Wood and Paper,Drought Extreme,0.002660,0.002266
+"Petroleum, Chemical and Non-Metallic Mineral Products",Drought Extreme,0.000743,0.000623
+Metal Products,Drought Extreme,0.000110,0.000092
+Electrical and Machinery,Drought Extreme,0.000800,0.000514
+Transport Equipment,Drought Extreme,0.000505,0.000428
+Other Manufacturing,Drought Extreme,0.007996,0.004362
+Recycling,Drought Extreme,0.005107,0.002476
+"Electricity, Gas and Water",Drought Extreme,0.000137,0.000230
+Construction,Drought Extreme,0.000420,0.000227
+Maintenance and Repair,Drought Extreme,0.000139,0.000406
+Wholesale Trade,Drought Extreme,0.000215,0.000255
+Retail Trade,Drought Extreme,0.000266,0.000201
+Hotels and Restraurants,Drought Extreme,0.005025,0.004276
+Transport,Drought Extreme,0.000301,0.000246
+Post and Telecommunications,Drought Extreme,0.000077,0.000091
+Finacial Intermediation and Business Activities,Drought Extreme,0.000131,0.000142
+Public Administration,Drought Extreme,0.000054,0.000056
+"Education, Health and Other Services",Drought Extreme,0.000184,0.000185
+Private Households,Drought Extreme,0.000204,0.000111
+Others,Drought Extreme,0.000057,0.000053
+Re-export & Re-import,Drought Extreme,0.000527,0.000855
+Agriculture,Compound Extreme,0.566046,0.584456
+Fishing,Compound Extreme,0.519487,0.538885
+Mining and Quarrying,Compound Extreme,0.000063,0.000068
+Food & Beverages,Compound Extreme,0.038826,0.037348
+Textiles and Wearing Apparel,Compound Extreme,0.025230,0.025584
+Wood and Paper,Compound Extreme,0.003679,0.003568
+"Petroleum, Chemical and Non-Metallic Mineral Products",Compound Extreme,0.001172,0.001165
+Metal Products,Compound Extreme,0.000155,0.000144
+Electrical and Machinery,Compound Extreme,0.001218,0.001210
+Transport Equipment,Compound Extreme,0.000734,0.000725
+Other Manufacturing,Compound Extreme,0.012766,0.013053
+Recycling,Compound Extreme,0.008660,0.006179
+"Electricity, Gas and Water",Compound Extreme,0.000135,0.000190
+Construction,Compound Extreme,0.000695,0.000722
+Maintenance and Repair,Compound Extreme,0.000188,0.000362
+Wholesale Trade,Compound Extreme,0.000303,0.000335
+Retail Trade,Compound Extreme,0.000367,0.000362
+Hotels and Restraurants,Compound Extreme,0.007549,0.007512
+Transport,Compound Extreme,0.000553,0.000572
+Post and Telecommunications,Compound Extreme,0.000099,0.000106
+Finacial Intermediation and Business Activities,Compound Extreme,0.000185,0.000193
+Public Administration,Compound Extreme,0.000073,0.000080
+"Education, Health and Other Services",Compound Extreme,0.000285,0.000321
+Private Households,Compound Extreme,0.000338,0.000352
+Others,Compound Extreme,0.000091,0.000105
+Re-export & Re-import,Compound Extreme,0.000760,0.001052
+Agriculture,Pluvial Severe,0.386142,0.400521
+Fishing,Pluvial Severe,0.362982,0.352234
+Mining and Quarrying,Pluvial Severe,0.000023,0.000026
+Food & Beverages,Pluvial Severe,0.022309,0.024316
+Textiles and Wearing Apparel,Pluvial Severe,0.016388,0.018473
+Wood and Paper,Pluvial Severe,0.002200,0.002127
+"Petroleum, Chemical and Non-Metallic Mineral Products",Pluvial Severe,0.000634,0.000687
+Metal Products,Pluvial Severe,0.000080,0.000091
+Electrical and Machinery,Pluvial Severe,0.000748,0.000843
+Transport Equipment,Pluvial Severe,0.000420,0.000461
+Other Manufacturing,Pluvial Severe,0.008244,0.008907
+Recycling,Pluvial Severe,0.004190,0.003626
+"Electricity, Gas and Water",Pluvial Severe,0.000016,0.000019
+Construction,Pluvial Severe,0.000435,0.000483
+Maintenance and Repair,Pluvial Severe,0.000082,0.000091
+Wholesale Trade,Pluvial Severe,0.000133,0.000142
+Retail Trade,Pluvial Severe,0.000209,0.000238
+Hotels and Restraurants,Pluvial Severe,0.004719,0.004825
+Transport,Pluvial Severe,0.000317,0.000351
+Post and Telecommunications,Pluvial Severe,0.000038,0.000047
+Finacial Intermediation and Business Activities,Pluvial Severe,0.000079,0.000085
+Public Administration,Pluvial Severe,0.000041,0.000047
+"Education, Health and Other Services",Pluvial Severe,0.000168,0.000191
+Private Households,Pluvial Severe,0.000207,0.000233
+Others,Pluvial Severe,0.000048,0.000054
+Re-export & Re-import,Pluvial Severe,0.000242,0.000294
+Agriculture,Drought Severe,0.537300,0.564186
+Fishing,Drought Severe,0.512469,0.543213
+Mining and Quarrying,Drought Severe,0.000093,0.000074
+Food & Beverages,Drought Severe,0.038779,0.038556
+Textiles and Wearing Apparel,Drought Severe,0.022594,0.024024
+Wood and Paper,Drought Severe,0.003815,0.003537
+"Petroleum, Chemical and Non-Metallic Mineral Products",Drought Severe,0.001031,0.001030
+Metal Products,Drought Severe,0.000168,0.000164
+Electrical and Machinery,Drought Severe,0.001166,0.001232
+Transport Equipment,Drought Severe,0.000736,0.000737
+Other Manufacturing,Drought Severe,0.012253,0.013567
+Recycling,Drought Severe,0.008048,0.007901
+"Electricity, Gas and Water",Drought Severe,0.000126,0.000128
+Construction,Drought Severe,0.000682,0.000769
+Maintenance and Repair,Drought Severe,0.000186,0.000261
+Wholesale Trade,Drought Severe,0.000288,0.000319
+Retail Trade,Drought Severe,0.000479,0.000412
+Hotels and Restraurants,Drought Severe,0.006624,0.006399
+Transport,Drought Severe,0.000466,0.000466
+Post and Telecommunications,Drought Severe,0.000106,0.000095
+Finacial Intermediation and Business Activities,Drought Severe,0.000161,0.000169
+Public Administration,Drought Severe,0.000087,0.000078
+"Education, Health and Other Services",Drought Severe,0.000278,0.000272
+Private Households,Drought Severe,0.000320,0.000351
+Others,Drought Severe,0.000069,0.000082
+Re-export & Re-import,Drought Severe,0.000642,0.000581
+Agriculture,Compound Severe,0.781214,0.813570
+Fishing,Compound Severe,0.772737,0.794732
+Mining and Quarrying,Compound Severe,0.000108,0.000071
+Food & Beverages,Compound Severe,0.046080,0.046900
+Textiles and Wearing Apparel,Compound Severe,0.034582,0.037801
+Wood and Paper,Compound Severe,0.004809,0.004751
+"Petroleum, Chemical and Non-Metallic Mineral Products",Compound Severe,0.001530,0.001477
+Metal Products,Compound Severe,0.000223,0.000202
+Electrical and Machinery,Compound Severe,0.001748,0.001820
+Transport Equipment,Compound Severe,0.001016,0.001046
+Other Manufacturing,Compound Severe,0.019634,0.021507
+Recycling,Compound Severe,0.011993,0.011351
+"Electricity, Gas and Water",Compound Severe,0.000157,0.000088
+Construction,Compound Severe,0.001106,0.001228
+Maintenance and Repair,Compound Severe,0.000273,0.000272
+Wholesale Trade,Compound Severe,0.000437,0.000416
+Retail Trade,Compound Severe,0.000654,0.000561
+Hotels and Restraurants,Compound Severe,0.009784,0.009503
+Transport,Compound Severe,0.000738,0.000731
+Post and Telecommunications,Compound Severe,0.000142,0.000121
+Finacial Intermediation and Business Activities,Compound Severe,0.000232,0.000206
+Public Administration,Compound Severe,0.000118,0.000108
+"Education, Health and Other Services",Compound Severe,0.000405,0.000410
+Private Households,Compound Severe,0.000478,0.000530
+Others,Compound Severe,0.000117,0.000129
+Re-export & Re-import,Compound Severe,0.000875,0.000786
+Agriculture,Pluvial Moderate,0.440052,0.476846
+Fishing,Pluvial Moderate,0.384713,0.416710
+Mining and Quarrying,Pluvial Moderate,0.000025,0.000024
+Food & Beverages,Pluvial Moderate,0.020816,0.024189
+Textiles and Wearing Apparel,Pluvial Moderate,0.013099,0.017527
+Wood and Paper,Pluvial Moderate,0.001983,0.002457
+"Petroleum, Chemical and Non-Metallic Mineral Products",Pluvial Moderate,0.000593,0.000743
+Metal Products,Pluvial Moderate,0.000073,0.000089
+Electrical and Machinery,Pluvial Moderate,0.000600,0.000792
+Transport Equipment,Pluvial Moderate,0.000403,0.000481
+Other Manufacturing,Pluvial Moderate,0.006805,0.008858
+Recycling,Pluvial Moderate,0.004606,0.004538
+"Electricity, Gas and Water",Pluvial Moderate,0.000013,0.000012
+Construction,Pluvial Moderate,0.000370,0.000477
+Maintenance and Repair,Pluvial Moderate,0.000085,0.000095
+Wholesale Trade,Pluvial Moderate,0.000129,0.000144
+Retail Trade,Pluvial Moderate,0.000223,0.000244
+Hotels and Restraurants,Pluvial Moderate,0.004285,0.005412
+Transport,Pluvial Moderate,0.000299,0.000389
+Post and Telecommunications,Pluvial Moderate,0.000049,0.000052
+Finacial Intermediation and Business Activities,Pluvial Moderate,0.000069,0.000087
+Public Administration,Pluvial Moderate,0.000047,0.000050
+"Education, Health and Other Services",Pluvial Moderate,0.000156,0.000187
+Private Households,Pluvial Moderate,0.000150,0.000204
+Others,Pluvial Moderate,0.000036,0.000049
+Re-export & Re-import,Pluvial Moderate,0.000262,0.000314
+Agriculture,Drought Moderate,0.786868,0.797300
+Fishing,Drought Moderate,0.749966,0.749765
+Mining and Quarrying,Drought Moderate,0.000070,0.000089
+Food & Beverages,Drought Moderate,0.039865,0.042519
+Textiles and Wearing Apparel,Drought Moderate,0.026510,0.024954
+Wood and Paper,Drought Moderate,0.004704,0.004758
+"Petroleum, Chemical and Non-Metallic Mineral Products",Drought Moderate,0.001341,0.001260
+Metal Products,Drought Moderate,0.000186,0.000199
+Electrical and Machinery,Drought Moderate,0.001344,0.001408
+Transport Equipment,Drought Moderate,0.000918,0.001001
+Other Manufacturing,Drought Moderate,0.013815,0.014194
+Recycling,Drought Moderate,0.014823,0.015251
+"Electricity, Gas and Water",Drought Moderate,0.000102,0.000150
+Construction,Drought Moderate,0.000723,0.000765
+Maintenance and Repair,Drought Moderate,0.000213,0.000355
+Wholesale Trade,Drought Moderate,0.000360,0.000385
+Retail Trade,Drought Moderate,0.000503,0.000531
+Hotels and Restraurants,Drought Moderate,0.009275,0.008464
+Transport,Drought Moderate,0.000655,0.000599
+Post and Telecommunications,Drought Moderate,0.000119,0.000133
+Finacial Intermediation and Business Activities,Drought Moderate,0.000203,0.000221
+Public Administration,Drought Moderate,0.000098,0.000107
+"Education, Health and Other Services",Drought Moderate,0.000324,0.000329
+Private Households,Drought Moderate,0.000324,0.000304
+Others,Drought Moderate,0.000079,0.000090
+Re-export & Re-import,Drought Moderate,0.001092,0.001058
+Agriculture,Compound Moderate,1.073078,1.113104
+Fishing,Compound Moderate,1.028440,1.053853
+Mining and Quarrying,Compound Moderate,0.000092,0.000110
+Food & Beverages,Compound Moderate,0.045301,0.050063
+Textiles and Wearing Apparel,Compound Moderate,0.036521,0.038283
+Wood and Paper,Compound Moderate,0.005606,0.006173
+"Petroleum, Chemical and Non-Metallic Mineral Products",Compound Moderate,0.001917,0.001852
+Metal Products,Compound Moderate,0.000343,0.000260
+Electrical and Machinery,Compound Moderate,0.001792,0.001974
+Transport Equipment,Compound Moderate,0.001198,0.001323
+Other Manufacturing,Compound Moderate,0.019826,0.022044
+Recycling,Compound Moderate,0.019409,0.019548
+"Electricity, Gas and Water",Compound Moderate,0.000129,0.000194
+Construction,Compound Moderate,0.001089,0.001234
+Maintenance and Repair,Compound Moderate,0.000317,0.000475
+Wholesale Trade,Compound Moderate,0.000540,0.000546
+Retail Trade,Compound Moderate,0.000742,0.000731
+Hotels and Restraurants,Compound Moderate,0.012016,0.012157
+Transport,Compound Moderate,0.000934,0.000946
+Post and Telecommunications,Compound Moderate,0.000165,0.000180
+Finacial Intermediation and Business Activities,Compound Moderate,0.000275,0.000311
+Public Administration,Compound Moderate,0.000135,0.000147
+"Education, Health and Other Services",Compound Moderate,0.000446,0.000476
+Private Households,Compound Moderate,0.000460,0.000471
+Others,Compound Moderate,0.000126,0.000148
+Re-export & Re-import,Compound Moderate,0.001754,0.001452
