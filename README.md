@@ -32,7 +32,7 @@ This repository accompanies the manuscript *Global supply chains transmit and bu
 
 ## Data availability
 
-Due to file size constraints, the input datasets and simulation outputs are hosted separately on [Zenodo](INSERT_ZENODO_DOI_LINK).
+Due to file size constraints, the input datasets and simulation outputs are hosted separately on [Zenodo]([INSERT_ZENODO_DOI_LINK](https://doi.org/10.5281/zenodo.25408826)).
 
 The Zenodo repository contains the following archives:
 
